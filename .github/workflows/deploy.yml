@@ -24,7 +24,15 @@ jobs:
           aws-region: us-east-1
 
       - name: Sync to S3
-        run: aws s3 sync . s3://${{ secrets.LANDING_BUCKET_NAME }} --delete --exclude ".git/*" --exclude ".github/*"
+        run: |
+          aws s3 sync . s3://${{ secrets.LANDING_BUCKET_NAME }} \
+            --delete \
+            --exclude "*" \
+            --include "index.html" \
+            --include "styles.css" \
+            --include "main.js" \
+            --include "Logos/*" \
+            --include "Photos/*"
 
       - name: Invalidate CloudFront
         run: aws cloudfront create-invalidation --distribution-id ${{ secrets.LANDING_CLOUDFRONT_ID }} --paths "/*"
