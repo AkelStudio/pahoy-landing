@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaHoy — El talento de tu comunidad</title>
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      .scroll-animate {
+        opacity: 1;
+        transform: none;
+      }
+      .scroll-child {
+        opacity: 1;
+        transform: none;
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <img src="Logos/IconLogo.png" alt="PaHoy logo" class="nav__logo">
+      <ul class="nav__list">
+        <li><a href="#about">Qué es</a></li>
+        <li><a href="#how-it-works">Cómo funciona</a></li>
+        <li><a href="#values">Valores</a></li>
+        <li><a href="#team">Equipo</a></li>
+        <li><a href="#cta">Únete</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </nav>
+  </header>
+  <main id="main-content">
+    <section id="hero" class="hero">
+      <img src="Logos/BigLogo.png" alt="PaHoy — plataforma de talento local" class="hero__logo">
+      <h1 class="hero__tagline">El talento de tu comunidad, <span class="accent">pa' hoy mismo</span></h1>
+    </section>
+
+    <section id="about" class="about scroll-animate">
+      <h2>Qué es PaHoy</h2>
+      <p>PaHoy es una plataforma que conecta el talento local con los miembros de la comunidad que necesitan servicios. Encuentra profesionales cerca de ti y contrata de forma rápida, confiable y directa.</p>
+    </section>
+
+    <section id="how-it-works" class="how-it-works scroll-animate">
+      <h2>Cómo funciona</h2>
+      <div class="steps-container">
+        <div class="step-card scroll-child">
+          <span class="step-card__number">1</span>
+          <h3 class="step-card__title">Busca</h3>
+          <p class="step-card__description">Encuentra el talento que necesitas cerca de ti</p>
+        </div>
+        <div class="step-card scroll-child">
+          <span class="step-card__number">2</span>
+          <h3 class="step-card__title">Conecta</h3>
+          <p class="step-card__description">Comunícate directamente con el prestador de servicios</p>
+        </div>
+        <div class="step-card scroll-child">
+          <span class="step-card__number">3</span>
+          <h3 class="step-card__title">Contrata</h3>
+          <p class="step-card__description">Recibe el servicio, pa' hoy mismo</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="values" class="values scroll-animate">
+      <h2>Nuestros Valores</h2>
+      <div class="cards-grid">
+        <div class="value-card scroll-child">
+          <h3 class="value-card__title">Talento</h3>
+        </div>
+        <div class="value-card scroll-child">
+          <h3 class="value-card__title">Comunidad</h3>
+        </div>
+        <div class="value-card scroll-child">
+          <h3 class="value-card__title">Trabajo</h3>
+        </div>
+        <div class="value-card scroll-child">
+          <h3 class="value-card__title">Honestidad</h3>
+        </div>
+        <div class="value-card scroll-child">
+          <h3 class="value-card__title">Compromiso</h3>
+        </div>
+        <div class="value-card scroll-child">
+          <h3 class="value-card__title">Oportunidad</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="team scroll-animate">
+      <h2>Equipo</h2>
+      <div class="cards-grid">
+        <div class="team-card scroll-child">
+          <img src="Photos/Guish.jpeg" alt="Foto de Guish (Guillermo Herrera), Product Designer" class="team-card__photo">
+          <p class="team-card__name">Guish (Guillermo Herrera)</p>
+          <p class="team-card__role">Product Designer</p>
+        </div>
+        <div class="team-card scroll-child">
+          <img src="Photos/Aidnes.jpeg" alt="Foto de Aidnes Sánchez, QA / Estratega" class="team-card__photo">
+          <p class="team-card__name">Aidnes Sánchez</p>
+          <p class="team-card__role">QA / Estratega</p>
+        </div>
+        <div class="team-card scroll-child">
+          <img src="Photos/Juan.jpeg" alt="Foto de Juan Hernández, InfraSec / Compliance Advisor" class="team-card__photo">
+          <p class="team-card__name">Juan Hernández</p>
+          <p class="team-card__role">InfraSec / Compliance Advisor</p>
+        </div>
+        <div class="team-card scroll-child">
+          <img src="Photos/Rizcalla.jpeg" alt="Foto de BSc. Rizcalla Akel, Biólogo, Data Analyst, Django Enthusiast" class="team-card__photo">
+          <p class="team-card__name">BSc. Rizcalla Akel</p>
+          <p class="team-card__role">Biólogo, Data Analyst, Django Enthusiast</p>
+        </div>
+        <div class="team-card scroll-child">
+          <img src="Photos/Fares.jpeg" alt="Foto de Fares Akel, Full-Stack Dev, Freeman on the land" class="team-card__photo">
+          <p class="team-card__name">Fares Akel</p>
+          <p class="team-card__role">Full-Stack Dev, Freeman on the land</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="cta scroll-animate">
+      <h2>¿Listo para encontrar talento?</h2>
+      <p>Únete a la comunidad que está transformando la forma de conectar con servicios locales.</p>
+      <a href="https://app.pahoy.online" class="btn-primary">Únete a PaHoy</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <img src="Logos/IconLogo.png" alt="PaHoy logo" class="footer__logo">
+    <p>&copy; 2025 PaHoy. Todos los derechos reservados.</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

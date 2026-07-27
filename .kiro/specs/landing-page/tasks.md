@@ -64,25 +64,25 @@ Build a single-page scrolling landing page for PaHoy using vanilla HTML, CSS, an
     - Ensure no horizontal overflow at 320px viewport
     - _Requirements: 8.1, 8.2, 8.3, 8.4, 9.1, 9.2, 9.3, 9.4_
 
-- [~] 4. Checkpoint - Verify CSS renders correctly
+- [x] 4. Checkpoint - Verify CSS renders correctly
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 5. Implement JavaScript interactivity
-  - [-] 5.1 Create main.js with scroll animations and smooth scrolling
+- [x] 5. Implement JavaScript interactivity
+  - [x] 5.1 Create main.js with scroll animations and smooth scrolling
     - Create `main.js` as an IIFE with 'use strict'
     - Implement `initScrollAnimations()`: check `prefers-reduced-motion`, create IntersectionObserver (threshold 0.15), observe all `.scroll-animate` elements, add `visible` class on intersection, unobserve after trigger
     - Add graceful fallback if IntersectionObserver is unavailable (add `visible` to all elements)
     - Implement `initSmoothScroll()`: listen on `a[href^="#"]` clicks, prevent default, scrollIntoView with smooth behavior, close mobile nav after scroll
     - _Requirements: 1.4, 8.1, 8.2, 8.3, 8.4_
 
-  - [~] 5.2 Add mobile navigation toggle and hero animation to main.js
+  - [x] 5.2 Add mobile navigation toggle and hero animation to main.js
     - Implement `initMobileNav()`: toggle `.open` class on `.nav__list`, update `aria-expanded` attribute on toggle button
     - Implement `closeMobileNav()`: helper to close nav and reset aria state
     - Implement `initHeroAnimation()`: add `.hero--loaded` class to hero element on DOMContentLoaded
     - Wire all init functions in a `DOMContentLoaded` event listener
     - _Requirements: 1.3, 2.3, 10.4_
 
-- [~] 6. Final checkpoint - Ensure full integration
+- [x] 6. Final checkpoint - Ensure full integration
   - Ensure all tests pass, ask the user if questions arise.
 
 - [ ]* 7. Write property-based tests
